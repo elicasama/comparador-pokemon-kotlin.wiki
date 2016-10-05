@@ -14,10 +14,10 @@ class Liz(private val poder: Float, private val edad: Int) {
         this.edadMas100
     }
 }
-```
+
 /**
  * forma de invocala
  */
-``` kotlin
+
 Liz(65.5f, 38).saludar()
 ```
